@@ -7,7 +7,7 @@ class Oven extends Thread {
     public void run() {
         while (on) {
             baked++;
-            try { Thread.sleep(100); } catch (Exception e) {} 
+            try { Thread.sleep(110); } catch (Exception e) {} 
         }
     }
 }
